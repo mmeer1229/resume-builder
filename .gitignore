@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+output/
+*.pdf
+.env*
+
+# Your real profile data stays local.
+profile/profile.yml
+profile/banned-terms.txt
+profile/sources/
+assets/

@@ -1,0 +1,3 @@
+# One term per line (client names, colleague names, internal project names).
+# Any rendered resume or letter containing one fails the leak check. Copy to profile/banned-terms.txt.
+Initech

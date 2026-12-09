@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{title}}</title>
+<style>{{css}}</style>
+</head>
+<body>
+<main class="page {{pageClass}}">
+  <header>
+    <h1><span class="first">{{firstName}}</span> <span class="last">{{lastName}}</span></h1>
+    <div class="contact">
+      <p>{{headline}} | {{location}}</p>
+      <p>{{phone}} | {{email}}</p>
+    </div>
+  </header>
+  <hr>
+  <p class="summary">{{summary}}</p>
+  <hr>
+  <section>
+    <h2>Professional Experience</h2>
+{{experience}}
+  </section>
+  <hr>
+  <section>
+    <h2>Technical Skills</h2>
+    <ul class="skills" style="--rows:{{skillRows}}">
+{{skills}}
+    </ul>
+  </section>
+  <hr>
+  <section>
+    <h2>Education</h2>
+{{education}}
+  </section>
+  <hr class="short">
+  {{photo}}
+</main>
+</body>
+</html>

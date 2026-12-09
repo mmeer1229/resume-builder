@@ -1,0 +1,91 @@
+# Fictional sample profile. Copy to profile/profile.yml and replace with your own data.
+contact:
+  name: Pat Example
+  phone: "555-010-0199"
+  email: pat@example.com
+  location: Springfield, ZZ
+
+summaries:
+  dev-mgr: "Software developer and manager with {{years}} years of experience shipping internal tools."
+  it-mgr: "IT manager with {{years}} years of experience running systems and vendors."
+  consulting: "Software consultant with {{years}} years of experience guiding clients to working solutions."
+
+roles:
+  - id: acme
+    company: Acme Widgets
+    title: Senior Software Developer
+    location: Springfield, ZZ
+    start: "2018-03"
+    end: "2022-06"
+    titles:
+      - title: Senior Software Developer
+        start: "2020-09"
+        end: "2022-06"
+      - title: Software Developer
+        start: "2018-03"
+        end: "2020-09"
+  - id: globex
+    company: Globex Corp
+    title: Manager, Digital Solutions
+    location: Remote
+    start: "2022-07"
+    note: Current role
+
+bullets:
+  - id: acme-inventory-sync
+    role: acme
+    text: Built an inventory sync service that cut manual stock counts by 40%.
+    tracks: [dev-mgr, consulting]
+    weight: 4
+    disclosure: public
+    source: "fixture#acme"
+  - id: acme-ci-pipeline
+    role: acme
+    text: Set up a CI pipeline that ran the full test suite on every commit.
+    tracks: [dev-mgr]
+    weight: 2
+    disclosure: public
+    source: "fixture#acme"
+  - id: globex-erp-rollout
+    role: globex
+    text: Led the ERP rollout for Initech across three plants.
+    publicText: Led an ERP rollout for a manufacturing client across three plants.
+    tracks: [it-mgr, consulting]
+    weight: 5
+    disclosure: redact-client
+    source: "fixture#globex"
+  - id: globex-vendor-review
+    role: globex
+    text: Consolidated five software vendors into two, saving about 25% of annual spend.
+    tracks: [it-mgr]
+    weight: 3
+    disclosure: public
+    source: "fixture#globex"
+  - id: globex-internal-audit
+    role: globex
+    text: Prepared an internal audit of access controls for the compliance team.
+    tracks: [it-mgr]
+    weight: 1
+    disclosure: internal-only
+    source: "fixture#globex"
+  - id: globex-team-lead
+    role: globex
+    text: Managed a team of four engineers and two analysts.
+    tracks: [dev-mgr, it-mgr, consulting]
+    weight: 3
+    disclosure: public
+    source: "fixture#globex"
+
+skills:
+  - group: Languages
+    items: [TypeScript, Python, SQL]
+  - group: Management
+    items: [Budgeting, Vendor management]
+    tracks: [it-mgr]
+
+education:
+  - school: Example State University
+    degree: BS Computer Science
+    start: "2014-08"
+    end: "2018-05"
+    honors: Dean's List

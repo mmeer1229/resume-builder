@@ -1,0 +1,2 @@
+# Fictional banned terms for tests.
+Vandelay Industries
